@@ -1,0 +1,26 @@
+# Core dependencies
+neo4j==5.24.0
+gremlinpython==3.7.2
+python-arango==8.3.3
+# asyncio-mqtt==0.16.2  # Not needed for basic functionality
+
+# Data processing
+pandas==2.2.3
+numpy==1.26.4
+
+# Statistics and analysis
+scipy==1.14.1
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# CLI and utilities
+click==8.1.7
+python-dotenv==1.0.1
+pyyaml==6.0.2
+requests==2.32.3
+
+# Development and testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+black==24.8.0
+flake8==7.1.1

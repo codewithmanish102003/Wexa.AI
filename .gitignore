@@ -1,0 +1,43 @@
+# Virtual environment
+venv/
+env/
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dataset files (large)
+datasets/*.csv
+datasets/*.txt
+datasets/*.json
+
+# Results — track JSON, ignore charts
+results/*.png
+results/*.svg
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials and secrets
+.env
+.env.local
+.env.production
+*.key
+*.pem

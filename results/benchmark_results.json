@@ -1,0 +1,346 @@
+{
+  "cognodb": {
+    "database": "cognodb",
+    "data_loading": {
+      "load_nodes": 29024.692699999945,
+      "load_edges": 89078.26880000005,
+      "nodes_per_sec": 172.26711240942817,
+      "edges_per_sec": 168.29020368209032
+    },
+    "traversals": {
+      "1_hop_traversal": {
+        "operation": "1_hop_traversal",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 294.676,
+        "median_ms": 305.058,
+        "p50_ms": 305.058,
+        "p95_ms": 329.354,
+        "p99_ms": 358.822,
+        "min_ms": 261.924,
+        "max_ms": 377.07,
+        "std_ms": 24.138,
+        "throughput_ops_sec": 3.4,
+        "error_rate": 0.0
+      },
+      "2_hop_traversal": {
+        "operation": "2_hop_traversal",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 304.165,
+        "median_ms": 307.051,
+        "p50_ms": 307.051,
+        "p95_ms": 319.002,
+        "p99_ms": 349.006,
+        "min_ms": 263.064,
+        "max_ms": 351.285,
+        "std_ms": 16.213,
+        "throughput_ops_sec": 3.3,
+        "error_rate": 0.0
+      },
+      "3_hop_traversal": {
+        "operation": "3_hop_traversal",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 333.783,
+        "median_ms": 309.072,
+        "p50_ms": 309.072,
+        "p95_ms": 420.221,
+        "p99_ms": 654.426,
+        "min_ms": 266.002,
+        "max_ms": 696.817,
+        "std_ms": 61.06,
+        "throughput_ops_sec": 3.0,
+        "error_rate": 0.0
+      }
+    },
+    "lookups": {
+      "point_lookup": {
+        "operation": "point_lookup",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 307.548,
+        "median_ms": 307.16,
+        "p50_ms": 307.16,
+        "p95_ms": 351.429,
+        "p99_ms": 356.42,
+        "min_ms": 262.088,
+        "max_ms": 398.918,
+        "std_ms": 22.029,
+        "throughput_ops_sec": 3.3,
+        "error_rate": 0.0
+      },
+      "filtered_lookup": {
+        "operation": "filtered_lookup",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 315.785,
+        "median_ms": 307.148,
+        "p50_ms": 307.148,
+        "p95_ms": 345.076,
+        "p99_ms": 393.806,
+        "min_ms": 266.861,
+        "max_ms": 1204.029,
+        "std_ms": 91.125,
+        "throughput_ops_sec": 3.2,
+        "error_rate": 0.0
+      }
+    },
+    "aggregations": {
+      "count_nodes": {
+        "operation": "count_nodes",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 317.795,
+        "median_ms": 306.583,
+        "p50_ms": 306.583,
+        "p95_ms": 342.18,
+        "p99_ms": 783.102,
+        "min_ms": 261.555,
+        "max_ms": 1077.269,
+        "std_ms": 92.463,
+        "throughput_ops_sec": 3.1,
+        "error_rate": 0.0
+      },
+      "count_edges": {
+        "operation": "count_edges",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 347.309,
+        "median_ms": 306.951,
+        "p50_ms": 306.951,
+        "p95_ms": 373.297,
+        "p99_ms": 1293.424,
+        "min_ms": 261.483,
+        "max_ms": 2330.521,
+        "std_ms": 236.974,
+        "throughput_ops_sec": 2.9,
+        "error_rate": 0.0
+      },
+      "aggregate_by_label": {
+        "operation": "aggregate_by_label",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 324.017,
+        "median_ms": 307.574,
+        "p50_ms": 307.574,
+        "p95_ms": 352.077,
+        "p99_ms": 775.798,
+        "min_ms": 271.634,
+        "max_ms": 1124.857,
+        "std_ms": 104.035,
+        "throughput_ops_sec": 3.1,
+        "error_rate": 0.0
+      }
+    },
+    "database_stats": {
+      "platform": "CognoDB Cloud",
+      "error": "{code: Neo.TransientError.General.OutOfTimeError} {message: context deadline exceeded}",
+      "instance_specs": {
+        "cpu": "0.5 vCPU (burstable)",
+        "memory": "256 MB RAM",
+        "storage": "1 GB disk"
+      }
+    },
+    "dataset_info": {
+      "nodes": 5000,
+      "edges": 14991
+    }
+  },
+  "neo4j": {
+    "database": "neo4j",
+    "data_loading": {
+      "load_nodes": 1351.7636000000266,
+      "load_edges": 3998.8687000001164,
+      "nodes_per_sec": 3698.8716074318777,
+      "edges_per_sec": 3748.810257260901
+    },
+    "traversals": {
+      "1_hop_traversal": {
+        "operation": "1_hop_traversal",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 86.271,
+        "median_ms": 84.477,
+        "p50_ms": 84.477,
+        "p95_ms": 90.405,
+        "p99_ms": 100.517,
+        "min_ms": 82.181,
+        "max_ms": 180.134,
+        "std_ms": 9.841,
+        "throughput_ops_sec": 11.6,
+        "error_rate": 0.0
+      },
+      "2_hop_traversal": {
+        "operation": "2_hop_traversal",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 86.752,
+        "median_ms": 84.238,
+        "p50_ms": 84.238,
+        "p95_ms": 95.492,
+        "p99_ms": 104.723,
+        "min_ms": 81.669,
+        "max_ms": 197.926,
+        "std_ms": 11.833,
+        "throughput_ops_sec": 11.5,
+        "error_rate": 0.0
+      },
+      "3_hop_traversal": {
+        "operation": "3_hop_traversal",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 87.749,
+        "median_ms": 84.5,
+        "p50_ms": 84.5,
+        "p95_ms": 95.659,
+        "p99_ms": 105.258,
+        "min_ms": 81.992,
+        "max_ms": 292.261,
+        "std_ms": 20.904,
+        "throughput_ops_sec": 11.4,
+        "error_rate": 0.0
+      }
+    },
+    "lookups": {
+      "point_lookup": {
+        "operation": "point_lookup",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 108.039,
+        "median_ms": 84.694,
+        "p50_ms": 84.694,
+        "p95_ms": 120.775,
+        "p99_ms": 691.068,
+        "min_ms": 82.211,
+        "max_ms": 943.665,
+        "std_ms": 112.754,
+        "throughput_ops_sec": 9.3,
+        "error_rate": 0.0
+      },
+      "filtered_lookup": {
+        "operation": "filtered_lookup",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 89.244,
+        "median_ms": 86.232,
+        "p50_ms": 86.232,
+        "p95_ms": 100.946,
+        "p99_ms": 107.367,
+        "min_ms": 83.322,
+        "max_ms": 204.896,
+        "std_ms": 12.677,
+        "throughput_ops_sec": 11.2,
+        "error_rate": 0.0
+      }
+    },
+    "aggregations": {
+      "count_nodes": {
+        "operation": "count_nodes",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 86.834,
+        "median_ms": 85.181,
+        "p50_ms": 85.181,
+        "p95_ms": 92.59,
+        "p99_ms": 103.469,
+        "min_ms": 82.08,
+        "max_ms": 183.06,
+        "std_ms": 10.176,
+        "throughput_ops_sec": 11.5,
+        "error_rate": 0.0
+      },
+      "count_edges": {
+        "operation": "count_edges",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 97.772,
+        "median_ms": 85.101,
+        "p50_ms": 85.101,
+        "p95_ms": 93.239,
+        "p99_ms": 126.067,
+        "min_ms": 82.227,
+        "max_ms": 1233.92,
+        "std_ms": 114.269,
+        "throughput_ops_sec": 10.2,
+        "error_rate": 0.0
+      },
+      "aggregate_by_label": {
+        "operation": "aggregate_by_label",
+        "total_runs": 100,
+        "successful_runs": 100,
+        "failed_runs": 0,
+        "mean_ms": 89.265,
+        "median_ms": 87.806,
+        "p50_ms": 87.806,
+        "p95_ms": 100.023,
+        "p99_ms": 102.981,
+        "min_ms": 84.094,
+        "max_ms": 142.5,
+        "std_ms": 6.46,
+        "throughput_ops_sec": 11.2,
+        "error_rate": 0.0
+      }
+    },
+    "database_stats": {
+      "platform": "Neo4j AuraDB Free",
+      "instance_specs": {
+        "cpu": "Free tier (shared)",
+        "memory": "Free tier (shared)",
+        "storage": "200k nodes / 400k rels limit"
+      },
+      "node_count": 5000,
+      "edge_count": 74955000,
+      "storage_size_mb": "not observable"
+    },
+    "dataset_info": {
+      "nodes": 5000,
+      "edges": 14991
+    }
+  },
+  "_metadata": {
+    "dataset": {
+      "name": "synthetic_social_5000",
+      "source": "synthetic",
+      "nodes": 5000,
+      "edges": 14991,
+      "node_labels": [
+        "User"
+      ],
+      "edge_labels": [
+        "FOLLOWS"
+      ],
+      "properties": [
+        "location",
+        "active",
+        "age",
+        "created_at",
+        "weight"
+      ]
+    },
+    "timestamp": "2026-08-11T09:55:04.522529",
+    "benchmark_config": {
+      "iterations": 100,
+      "warmup_iterations": 10,
+      "concurrent_clients": 10,
+      "max_connections": 50,
+      "timeout_seconds": 30,
+      "random_seed": 42
+    }
+  }
+}
